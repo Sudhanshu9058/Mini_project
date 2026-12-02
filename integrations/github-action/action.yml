@@ -1,0 +1,42 @@
+name: "VibeAudit security check"
+description: "Scan a project with VibeAudit, upload SARIF results and fail the build if the security gate is not met."
+inputs:
+  path:
+    description: "Folder to scan"
+    default: "."
+  fail-under:
+    description: "Fail if the score is below this number"
+    default: "60"
+  fail-on:
+    description: "Fail if any finding at this band or worse remains (critical or high). Leave empty to skip."
+    default: ""
+  baseline:
+    description: "Optional path to a vibeaudit-baseline.json of accepted findings"
+    default: ""
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install VibeAudit
+      shell: bash
+      run: pip install -q pydantic httpx fastapi python-multipart segno
+      working-directory: ${{ github.action_path }}/../..
+    - name: Scan
+      id: scan
+      shell: bash
+      env:
+        TARGET: ${{ inputs.path }}
+        FAIL_UNDER: ${{ inputs.fail-under }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        BASELINE: ${{ inputs.baseline }}
+        WORKSPACE: ${{ github.workspace }}
+      working-directory: ${{ github.action_path }}/../..
+      run: |
+        ARGS=""
+        [ -n "$FAIL_ON" ] && ARGS="$ARGS --fail-on $FAIL_ON"
+        [ -n "$BASELINE" ] && ARGS="$ARGS --baseline $WORKSPACE/$BASELINE"
+        python -m app.cli "$WORKSPACE/$TARGET" --format sarif --output "$WORKSPACE/vibeaudit.sarif" $ARGS || true
+        python -m app.cli "$WORKSPACE/$TARGET" --format pr-comment --output "$WORKSPACE/vibeaudit-comment.md" $ARGS || true
+        python -m app.cli "$WORKSPACE/$TARGET" --fail-under "$FAIL_UNDER" $ARGS > /dev/null

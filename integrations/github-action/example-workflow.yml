@@ -1,0 +1,37 @@
+# Copy to .github/workflows/vibeaudit.yml in the project you want to protect.
+# NOTE: written for review; it has not been run on GitHub by the author. Test it on a throwaway repository first.
+name: VibeAudit
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  security-events: write
+  pull-requests: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: VibeAudit
+        uses: your-org/vibeaudit/integrations/github-action@v1
+        with:
+          path: "."
+          fail-under: "60"
+          fail-on: "critical"
+      - name: Upload results to GitHub code scanning
+        if: always()
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: vibeaudit.sarif
+      - name: Comment on the pull request
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const body = fs.readFileSync("vibeaudit-comment.md", "utf8");
+            await github.rest.issues.createComment({ ...context.repo, issue_number: context.issue.number, body });
