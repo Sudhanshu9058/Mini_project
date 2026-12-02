@@ -1,0 +1,116 @@
+[
+ {
+  "id": "P1",
+  "check": "C1",
+  "file": "config.py",
+  "contains": "API_KEY"
+ },
+ {
+  "id": "P2",
+  "check": "C1",
+  "file": "config.py",
+  "contains": "DB_PASSWORD"
+ },
+ {
+  "id": "P3",
+  "check": "C1",
+  "file": "config.py",
+  "contains": "DATABASE_URL"
+ },
+ {
+  "id": "P4",
+  "check": "C7",
+  "file": "config.py",
+  "contains": "SECRET_KEY"
+ },
+ {
+  "id": "P5",
+  "check": "C2",
+  "file": "app.py",
+  "contains": "SELECT * FROM users WHERE name"
+ },
+ {
+  "id": "P6",
+  "check": "C4",
+  "file": "app.py",
+  "contains": "md5"
+ },
+ {
+  "id": "P7",
+  "check": "C9",
+  "file": "app.py",
+  "contains": "/admin/users"
+ },
+ {
+  "id": "P8",
+  "check": "C9",
+  "file": "app.py",
+  "contains": "/admin/delete"
+ },
+ {
+  "id": "P9",
+  "check": "C10",
+  "file": "app.py",
+  "contains": "/tasks/"
+ },
+ {
+  "id": "P10",
+  "check": "C3",
+  "file": "app.py",
+  "contains": "render_template_string"
+ },
+ {
+  "id": "P11",
+  "check": "C5",
+  "file": "app.py",
+  "contains": "eval("
+ },
+ {
+  "id": "P12",
+  "check": "C6",
+  "file": "app.py",
+  "contains": "debug=True"
+ },
+ {
+  "id": "P13",
+  "check": "C7",
+  "file": "app.py",
+  "contains": "SESSION_COOKIE_HTTPONLY"
+ },
+ {
+  "id": "P14",
+  "check": "C8",
+  "file": "app.py",
+  "contains": "get_json"
+ },
+ {
+  "id": "P15",
+  "check": "C3",
+  "file": "templates/comments.html",
+  "contains": "|safe"
+ },
+ {
+  "id": "P16",
+  "check": "C17",
+  "file": "requirements.txt",
+  "contains": "flask=="
+ },
+ {
+  "id": "P17",
+  "check": "C17",
+  "file": "requirements.txt",
+  "contains": "pyyaml=="
+ },
+ {
+  "id": "P18",
+  "check": "C18",
+  "file": "app.py",
+  "contains": "def admin_delete"
+ },
+ {
+  "id": "P19",
+  "check": "C19",
+  "file": "app.py",
+  "contains": "login"
+ }
+]

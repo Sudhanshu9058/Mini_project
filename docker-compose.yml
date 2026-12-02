@@ -1,0 +1,12 @@
+# NOTE: written for review; Docker was not available where this was authored, so build it once before relying on it.
+services:
+  vibeaudit:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"     # reachable from this computer only, because the API has no login
+    env_file:
+      - .env          # GEMINI_API_KEY, VIBEAUDIT_ACCESS_CODE, ...
+    volumes:
+      - vibeaudit-cache:/app/.cache
+volumes:
+  vibeaudit-cache:

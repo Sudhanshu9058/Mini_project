@@ -1,0 +1,275 @@
+{
+ "note": "Generated from app/advisories.py. A SMALL sample of well-known public advisories, not a complete database. Verify at osv.dev and use pip-audit / npm audit.",
+ "advisories": [
+  {
+   "eco": "pypi",
+   "pkg": "flask",
+   "id": "CVE-2023-30861",
+   "severity": 4,
+   "summary": "the session cookie can be cached and served to other users behind a caching proxy",
+   "introduced": "0",
+   "fixed": "2.2.5"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "flask",
+   "id": "CVE-2023-30861",
+   "severity": 4,
+   "summary": "the session cookie can be cached and served to other users behind a caching proxy",
+   "introduced": "2.3.0",
+   "fixed": "2.3.2"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "werkzeug",
+   "id": "CVE-2024-34069",
+   "severity": 4,
+   "summary": "the debugger can allow code execution if a developer visits a malicious site while debug mode is on",
+   "introduced": "0",
+   "fixed": "3.0.3"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "werkzeug",
+   "id": "CVE-2023-25577",
+   "severity": 3,
+   "summary": "multipart form parsing can use excessive resources (denial of service)",
+   "introduced": "0",
+   "fixed": "2.2.3"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "jinja2",
+   "id": "CVE-2024-22195",
+   "severity": 3,
+   "summary": "the xmlattr filter allowed attribute injection (cross-site scripting)",
+   "introduced": "0",
+   "fixed": "3.1.3"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "jinja2",
+   "id": "CVE-2024-34064",
+   "severity": 3,
+   "summary": "the xmlattr filter accepted unsafe keys (cross-site scripting)",
+   "introduced": "0",
+   "fixed": "3.1.4"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "requests",
+   "id": "CVE-2023-32681",
+   "severity": 3,
+   "summary": "the Proxy-Authorization header can leak to destination servers on redirects",
+   "introduced": "0",
+   "fixed": "2.31.0"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "requests",
+   "id": "CVE-2024-35195",
+   "severity": 3,
+   "summary": "turning off certificate verification on the first request of a session can leave later requests unchecked",
+   "introduced": "0",
+   "fixed": "2.32.0"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "urllib3",
+   "id": "CVE-2023-45803",
+   "severity": 3,
+   "summary": "the request body is not removed on some redirects",
+   "introduced": "0",
+   "fixed": "1.26.18"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "urllib3",
+   "id": "CVE-2023-45803",
+   "severity": 3,
+   "summary": "the request body is not removed on some redirects",
+   "introduced": "2.0.0",
+   "fixed": "2.0.7"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "pyyaml",
+   "id": "CVE-2020-14343",
+   "severity": 5,
+   "summary": "full_load can execute arbitrary code from untrusted YAML",
+   "introduced": "0",
+   "fixed": "5.4"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "pillow",
+   "id": "CVE-2023-4863",
+   "severity": 4,
+   "summary": "a libwebp heap overflow when decoding crafted WebP images",
+   "introduced": "0",
+   "fixed": "10.0.1"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "django",
+   "id": "CVE-2024-27351",
+   "severity": 3,
+   "summary": "a regular-expression denial of service in Truncator.words()",
+   "introduced": "0",
+   "fixed": "3.2.25"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "django",
+   "id": "CVE-2024-27351",
+   "severity": 3,
+   "summary": "a regular-expression denial of service in Truncator.words()",
+   "introduced": "4.0",
+   "fixed": "4.2.11"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "django",
+   "id": "CVE-2024-27351",
+   "severity": 3,
+   "summary": "a regular-expression denial of service in Truncator.words()",
+   "introduced": "5.0",
+   "fixed": "5.0.3"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "gunicorn",
+   "id": "CVE-2024-1135",
+   "severity": 4,
+   "summary": "HTTP request smuggling through conflicting Transfer-Encoding handling",
+   "introduced": "0",
+   "fixed": "22.0.0"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "python-multipart",
+   "id": "CVE-2024-24762",
+   "severity": 3,
+   "summary": "a regular-expression denial of service through a crafted Content-Type header",
+   "introduced": "0",
+   "fixed": "0.0.7"
+  },
+  {
+   "eco": "pypi",
+   "pkg": "starlette",
+   "id": "CVE-2024-47874",
+   "severity": 3,
+   "summary": "multipart form parsing without size limits can exhaust memory (denial of service)",
+   "introduced": "0",
+   "fixed": "0.40.0"
+  },
+  {
+   "eco": "npm",
+   "pkg": "lodash",
+   "id": "CVE-2021-23337",
+   "severity": 4,
+   "summary": "command injection through the template function",
+   "introduced": "0",
+   "fixed": "4.17.21"
+  },
+  {
+   "eco": "npm",
+   "pkg": "lodash",
+   "id": "CVE-2019-10744",
+   "severity": 5,
+   "summary": "prototype pollution in defaultsDeep",
+   "introduced": "0",
+   "fixed": "4.17.12"
+  },
+  {
+   "eco": "npm",
+   "pkg": "express",
+   "id": "CVE-2024-29041",
+   "severity": 3,
+   "summary": "open redirect through malformed URLs in res.location and res.redirect",
+   "introduced": "0",
+   "fixed": "4.19.2"
+  },
+  {
+   "eco": "npm",
+   "pkg": "express",
+   "id": "CVE-2024-43796",
+   "severity": 3,
+   "summary": "cross-site scripting in res.redirect with untrusted input",
+   "introduced": "0",
+   "fixed": "4.20.0"
+  },
+  {
+   "eco": "npm",
+   "pkg": "jsonwebtoken",
+   "id": "CVE-2022-23529",
+   "severity": 4,
+   "summary": "jwt.verify can be abused to run code when given a malicious key object",
+   "introduced": "0",
+   "fixed": "9.0.0"
+  },
+  {
+   "eco": "npm",
+   "pkg": "axios",
+   "id": "CVE-2023-45857",
+   "severity": 3,
+   "summary": "the XSRF-TOKEN cookie value can leak to other hosts in a header",
+   "introduced": "0",
+   "fixed": "1.6.0"
+  },
+  {
+   "eco": "npm",
+   "pkg": "minimist",
+   "id": "CVE-2021-44906",
+   "severity": 5,
+   "summary": "prototype pollution",
+   "introduced": "0",
+   "fixed": "1.2.6"
+  },
+  {
+   "eco": "npm",
+   "pkg": "node-fetch",
+   "id": "CVE-2022-0235",
+   "severity": 4,
+   "summary": "cookies and authorization headers can be forwarded to third-party sites on redirect",
+   "introduced": "0",
+   "fixed": "2.6.7"
+  },
+  {
+   "eco": "npm",
+   "pkg": "node-fetch",
+   "id": "CVE-2022-0235",
+   "severity": 4,
+   "summary": "cookies and authorization headers can be forwarded to third-party sites on redirect",
+   "introduced": "3.0.0",
+   "fixed": "3.1.1"
+  },
+  {
+   "eco": "npm",
+   "pkg": "moment",
+   "id": "CVE-2022-31129",
+   "severity": 3,
+   "summary": "a regular-expression denial of service in date parsing",
+   "introduced": "2.18.0",
+   "fixed": "2.29.4"
+  },
+  {
+   "eco": "npm",
+   "pkg": "body-parser",
+   "id": "CVE-2024-45590",
+   "severity": 3,
+   "summary": "denial of service with specially crafted URL-encoded payloads",
+   "introduced": "0",
+   "fixed": "1.20.3"
+  },
+  {
+   "eco": "npm",
+   "pkg": "ejs",
+   "id": "CVE-2022-29078",
+   "severity": 5,
+   "summary": "server-side template injection that can lead to code execution",
+   "introduced": "0",
+   "fixed": "3.1.7"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{ "name": "vibeaudit-e2e", "private": true, "type": "module", "devDependencies": { "jsdom": "^26.0.0" } }
